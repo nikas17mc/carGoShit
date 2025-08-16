@@ -1,0 +1,29 @@
+{
+  "name": "cargoshit",
+  "version": "0.0.0",
+  "description": "A game about a Car that i running strange Races.",
+  "keywords": [
+    "Car",
+    "Shit",
+    "Run",
+    "Race"
+  ],
+  "homepage": "https://github.com/nikas17mc/carGoShit#readme",
+  "bugs": {
+    "url": "https://github.com/nikas17mc/carGoShit/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nikas17mc/carGoShit.git"
+  },
+  "license": "ISC",
+  "author": "ニコライ",
+  "type": "module",
+  "main": "./source/scripts/main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "three": "^0.179.1"
+  }
+}
